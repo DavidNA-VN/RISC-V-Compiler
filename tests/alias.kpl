@@ -1,0 +1,5 @@
+PROGRAM Alias;
+VAR x: INTEGER;
+PROCEDURE Bump(VAR a: INTEGER; VAR b: INTEGER);
+BEGIN a := a + 1; b := b + a END;
+BEGIN x := 7; CALL Bump(x,x); CALL WRITEI(x) END.

@@ -1,0 +1,20 @@
+PROGRAM TestSwap;
+VAR a: INTEGER; b: INTEGER;
+
+PROCEDURE Swap(VAR x: INTEGER; VAR y: INTEGER);
+VAR temp: INTEGER;
+BEGIN
+  temp := x;
+  x := y;
+  y := temp
+END;
+
+BEGIN
+  a := 10;
+  b := 20;
+  CALL Swap(a, b);
+  CALL WRITEI(a);
+  CALL WRITELN;
+  CALL WRITEI(b);
+  CALL WRITELN
+END.

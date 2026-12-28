@@ -1,0 +1,3 @@
+PROGRAM Trap;
+VAR x: INTEGER; y: INTEGER;
+BEGIN x := READI; y := 7 / x; y := 1; CALL WRITEI(y) END.

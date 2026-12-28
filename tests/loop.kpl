@@ -1,0 +1,8 @@
+PROGRAM Loop;
+VAR a: ARRAY(.4.) OF INTEGER; j:INTEGER; n:INTEGER;
+BEGIN
+ j:=0; n:=6;
+ FOR a(.j.) := 1 TO n DO
+ BEGIN CALL WRITEI(a(.0.)); j:=1; n:=n-1 END;
+ CALL WRITELN; CALL WRITEI(a(.0.))
+END.

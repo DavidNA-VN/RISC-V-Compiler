@@ -1,0 +1,10 @@
+PROGRAM Join;
+VAR x: INTEGER; y: INTEGER; z: INTEGER;
+BEGIN
+  x := READI;
+  IF x < 0 THEN BEGIN y := 3; z := 5 END
+           ELSE BEGIN y := 4; z := 5 END;
+  CALL WRITEI(y + z);
+  WHILE y > 0 DO y := y - 1;
+  CALL WRITEI(y)
+END.

@@ -1,0 +1,7 @@
+PROGRAM Inline;
+VAR x: INTEGER;
+FUNCTION Square(a: INTEGER): INTEGER;
+BEGIN Square := a * a END;
+PROCEDURE Unused;
+BEGIN CALL WRITEI(999) END;
+BEGIN x := 7; CALL WRITEI(Square(x) + Square(2)) END.

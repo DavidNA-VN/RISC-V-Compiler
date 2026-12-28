@@ -1,0 +1,9 @@
+PROGRAM Slice;
+VAR y : INTEGER;
+    x : INTEGER;
+BEGIN
+  y := 7;
+  x := y + 2 * 5;
+  CALL WRITEI(x);
+  CALL WRITELN
+END.

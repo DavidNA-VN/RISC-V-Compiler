@@ -1,0 +1,6 @@
+PROGRAM Letters;
+TYPE T=ARRAY(.3.) OF CHAR;
+VAR x: T; i: INTEGER;
+FUNCTION F(c: CHAR): CHAR;
+BEGIN F := c END;
+BEGIN i:=1; x(.i.):=F('K'); CALL WRITEC(x(.i.)) END.

@@ -1,0 +1,1 @@
+PROGRAM P; VAR a:ARRAY(.2.) OF INTEGER; BEGIN a(.'x'.):=1 END.

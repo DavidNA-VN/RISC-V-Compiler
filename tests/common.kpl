@@ -1,0 +1,11 @@
+PROGRAM Common;
+VAR x: INTEGER; y: INTEGER; a: INTEGER; b: INTEGER;
+BEGIN
+  x := READI; y := READI;
+  a := x * y;
+  b := x * y;
+  CALL WRITEI(a + b);
+  x := x + 1;
+  CALL WRITELN;
+  CALL WRITEI(x * y)
+END.

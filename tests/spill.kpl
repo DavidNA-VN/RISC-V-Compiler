@@ -1,0 +1,1 @@
+PROGRAM Deep; VAR x:INTEGER; BEGIN x:=3; CALL WRITEI(x+(x+(x+(x+(x+(x+(x+(x+(x+(x+(x+(x+(x))))))))))))) END.

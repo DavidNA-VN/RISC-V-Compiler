@@ -1,0 +1,10 @@
+PROGRAM Math;
+VAR a: INTEGER; b: INTEGER;
+BEGIN
+  a := READI; b := READI;
+  CALL WRITEI((a + 5) * (b - 2) / 3);
+  CALL WRITELN;
+  CALL WRITEI(a * 8 - b + 3000);
+  CALL WRITELN;
+  CALL WRITEI(-a + b)
+END.
